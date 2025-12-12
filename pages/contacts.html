@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты</title>
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="d-flex">
+<div class="bg-dark text-white p-3 vh-100" style="width:220px;">
+    <h5>Меню</h5>
+    <ul class="nav flex-column">
+        <li class="nav-item"><a href="index.html" class="nav-link text-white">Главная</a></li>
+        <li class="nav-item"><a href="catalog.html" class="nav-link text-white">Каталог</a></li>
+        <li class="nav-item"><a href="category.html" class="nav-link text-white">Категории</a></li>
+        <li class="nav-item"><a href="contacts.html" class="nav-link text-white">Контакты</a></li>
+    </ul>
+</div>
+
+<div class="container mt-5">
+    <h1 class="text-center mb-4">Контакты</h1>
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <form method="POST" action="/">
+                <div class="mb-3">
+                    <label class="form-label">Имя</label>
+                    <input type="text" class="form-control" name="name">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Почта</label>
+                    <input type="email" class="form-control" name="email">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Сообщение</label>
+                    <textarea class="form-control" name="message" rows="4"></textarea>
+                </div>
+                <button class="btn btn-primary">Отправить</button>
+            </form>
+        </div>
+        <div class="col-md-5">
+            <h5>Наши контакты</h5>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua...</p>
+        </div>
+    </div>
+</div>
+</body>
+</html>
